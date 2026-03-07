@@ -1,6 +1,6 @@
 # 재색인과 Alias
 
-## 핵심 질문
+## 확인 포인트
 **매핑 변경 시 alias를 활용한 zero-downtime 인덱스 교체**
 
 ---
@@ -105,6 +105,5 @@ POST /_aliases
 
 ---
 
-## 다음 단계
-
-→ [20. Elasticsearch vs RDBMS 비교](elasticsearch-vs-rdb)
+## 이어서
+→ [Elasticsearch vs RDBMS 비교](elasticsearch-vs-rdb)

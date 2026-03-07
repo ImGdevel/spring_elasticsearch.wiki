@@ -1,6 +1,6 @@
 # nested와 parent-child 관계
 
-## 핵심 질문
+## 확인 포인트
 **1:N 관계를 nested vs parent-child vs 비정규화로 모델링**
 
 ---
@@ -133,6 +133,5 @@ nested나 parent-child는 정말 필요한 경우에만 사용.
 
 ---
 
-## 다음 단계
-
-→ [18. 모니터링](monitoring)
+## 이어서
+→ [모니터링](monitoring)

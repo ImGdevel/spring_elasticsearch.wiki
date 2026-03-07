@@ -1,6 +1,6 @@
 # 로컬 실행: docker-compose (ES + Kibana)
 
-## 핵심 질문
+## 확인 포인트
 **docker-compose로 ES + Kibana 띄우고 첫 문서 색인하기**
 
 ---
@@ -90,6 +90,5 @@ curl http://localhost:9200/posts/_count
 
 ---
 
-## 다음 단계
-
-→ [05. 매핑과 필드 타입](mapping-and-field-types)
+## 이어서
+→ [매핑과 필드 타입](mapping-and-field-types)

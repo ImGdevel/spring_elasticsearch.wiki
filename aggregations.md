@@ -1,6 +1,6 @@
 # Aggregation 집계
 
-## 핵심 질문
+## 확인 포인트
 **terms/date_histogram/range 집계로 분석 쿼리 구성**
 
 ---
@@ -128,6 +128,5 @@ GET /posts/_search
 
 ---
 
-## 다음 단계
-
-→ [12. 페이지네이션과 정렬](pagination-and-sorting)
+## 이어서
+→ [페이지네이션과 정렬](pagination-and-sorting)

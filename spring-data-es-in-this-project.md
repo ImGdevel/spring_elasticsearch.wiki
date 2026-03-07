@@ -1,6 +1,6 @@
 # 이 프로젝트의 Spring Data ES 코드 읽기
 
-## 핵심 질문
+## 확인 포인트
 **Strategy 패턴이 왜 여기 어울리나? Testcontainers를 왜 쓰나?**
 
 ---
@@ -85,6 +85,5 @@ class PostSearchIntegrationTest {
 
 ---
 
-## 다음 단계
-
-→ [08. 쿼리 타입: match vs term vs match_phrase](query-types-match-term)
+## 이어서
+→ [쿼리 타입: match vs term vs match_phrase](query-types-match-term)

@@ -1,6 +1,6 @@
 # 분석기/토크나이저/필터와 nori
 
-## 핵심 질문
+## 확인 포인트
 **분석기·토크나이저·필터가 검색에 미치는 영향, nori 한국어 분석기**
 
 ---
@@ -98,6 +98,5 @@ POST /_analyze
 
 ---
 
-## 다음 단계
-
-→ [07. 이 프로젝트의 Spring Data ES 코드 읽기](spring-data-es-in-this-project)
+## 이어서
+→ [이 프로젝트의 Spring Data ES 코드 읽기](spring-data-es-in-this-project)

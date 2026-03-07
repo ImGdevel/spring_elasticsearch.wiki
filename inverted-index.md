@@ -1,6 +1,6 @@
 # 역인덱스 원리
 
-## 핵심 질문
+## 확인 포인트
 **역인덱스가 LIKE보다 빠른 이유는?**
 
 ---
@@ -72,6 +72,5 @@ POST /posts/_analyze
 
 ---
 
-## 다음 단계
-
-→ [04. 로컬 실행: docker-compose (ES + Kibana)](local-dev-docker)
+## 이어서
+→ [로컬 실행: docker-compose (ES + Kibana)](local-dev-docker)

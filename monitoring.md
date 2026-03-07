@@ -1,6 +1,6 @@
 # 모니터링
 
-## 핵심 질문
+## 확인 포인트
 **_cat API, Kibana로 클러스터 상태 모니터링, slow log 설정**
 
 ---
@@ -93,6 +93,5 @@ GET /posts/_search { "query": { "match_all": {} } }
 
 ---
 
-## 다음 단계
-
-→ [19. 재색인과 Alias](reindex-and-alias)
+## 이어서
+→ [재색인과 Alias](reindex-and-alias)

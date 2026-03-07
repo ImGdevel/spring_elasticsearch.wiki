@@ -1,6 +1,6 @@
 # 복제와 샤딩
 
-## 핵심 질문
+## 확인 포인트
 **샤드 수 결정 기준, 레플리카의 읽기 성능 영향**
 
 ---
@@ -77,6 +77,5 @@ GET /_cluster/health/posts
 
 ---
 
-## 다음 단계
-
-→ [16. 성능 튜닝](performance-tuning)
+## 이어서
+→ [성능 튜닝](performance-tuning)

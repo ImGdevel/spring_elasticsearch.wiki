@@ -39,6 +39,8 @@
 - [트러블슈팅 플레이북](troubleshooting-playbook)
 - [초기 세팅 트러블슈팅 기록](initial-setup-troubleshooting)
 - [Phase 4~5 실행 트러블슈팅 기록](phase4-5-execution-troubleshooting)
+- [위키 재검토 루프](wiki-review-loop)
+- [위키 재검토 로그](wiki-review-log)
 
 <br />
 

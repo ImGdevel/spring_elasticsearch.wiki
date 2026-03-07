@@ -1,6 +1,6 @@
 # 하이라이트와 Suggest 자동완성
 
-## 핵심 질문
+## 확인 포인트
 **키워드 하이라이트, completion suggester로 자동완성**
 
 ---
@@ -114,6 +114,5 @@ GET /posts/_search
 
 ---
 
-## 다음 단계
-
-→ [14. 인덱스 생명주기 관리 (ILM)](index-lifecycle)
+## 이어서
+→ [인덱스 생명주기 관리 (ILM)](index-lifecycle)

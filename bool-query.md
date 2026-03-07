@@ -1,6 +1,6 @@
 # BoolQuery: must/should/filter/must_not
 
-## 핵심 질문
+## 확인 포인트
 **must/should/filter/must_not 조합, filter context에서 score 없는 이유**
 
 ---
@@ -86,6 +86,5 @@ GET /posts/_search
 
 ---
 
-## 다음 단계
-
-→ [10. range/fuzzy/wildcard 쿼리](range-fuzzy-wildcard)
+## 이어서
+→ [range/fuzzy/wildcard 쿼리](range-fuzzy-wildcard)

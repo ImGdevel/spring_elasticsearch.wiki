@@ -1,6 +1,6 @@
 # 페이지네이션과 정렬
 
-## 핵심 질문
+## 확인 포인트
 **from/size 10,000건 한계, search_after로 깊은 페이지 처리**
 
 ---
@@ -99,6 +99,5 @@ GET /posts/_search
 
 ---
 
-## 다음 단계
-
-→ [13. 하이라이트와 Suggest 자동완성](highlight-and-suggest)
+## 이어서
+→ [하이라이트와 Suggest 자동완성](highlight-and-suggest)

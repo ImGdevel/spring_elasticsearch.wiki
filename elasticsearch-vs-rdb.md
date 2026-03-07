@@ -1,6 +1,6 @@
 # Elasticsearch vs RDBMS 비교
 
-## 핵심 질문
+## 확인 포인트
 **JPA LIKE vs ES NativeQuery 비교, 두 앱 동시 실행으로 체감**
 
 ---

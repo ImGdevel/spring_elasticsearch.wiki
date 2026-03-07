@@ -177,7 +177,7 @@ curl -X DELETE http://localhost:9200/posts
 ### 배운 점
 
 `@Setting`/`@Mapping` 어노테이션 변경 후에는 반드시 인덱스를 삭제하고 재기동해야 한다.
-운영 환경에서는 Alias + Reindex 패턴으로 무중단 교체. → [19. 재색인과 Alias](reindex-and-alias)
+운영 환경에서는 Alias + Reindex 패턴으로 무중단 교체. → [재색인과 Alias](reindex-and-alias)
 
 ---
 

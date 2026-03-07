@@ -1,6 +1,6 @@
 # 쿼리 타입: match vs term vs match_phrase
 
-## 핵심 질문
+## 확인 포인트
 **match vs term vs match_phrase 차이, full-text vs exact match**
 
 ---
@@ -108,6 +108,5 @@ GET /posts/_search
 
 ---
 
-## 다음 단계
-
-→ [09. BoolQuery: must/should/filter/must_not](bool-query)
+## 이어서
+→ [BoolQuery: must/should/filter/must_not](bool-query)

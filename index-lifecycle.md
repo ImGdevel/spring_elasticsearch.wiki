@@ -1,6 +1,6 @@
 # 인덱스 생명주기 관리 (ILM)
 
-## 핵심 질문
+## 확인 포인트
 **ILM으로 오래된 인덱스 자동 관리 (Kafka 로그 컴팩션 대응)**
 
 ---
@@ -89,10 +89,9 @@ PUT /_index_template/posts-template
 }
 ```
 
-→ [19. 재색인과 Alias](reindex-and-alias)에서 Alias 활용 상세 설명
+→ [재색인과 Alias](reindex-and-alias)에서 Alias 활용 상세 설명
 
 ---
 
-## 다음 단계
-
-→ [15. 복제와 샤딩](replication-and-sharding)
+## 이어서
+→ [복제와 샤딩](replication-and-sharding)

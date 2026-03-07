@@ -1,6 +1,6 @@
 # range/fuzzy/wildcard 쿼리
 
-## 핵심 질문
+## 확인 포인트
 **숫자/날짜 범위, 오타 허용(fuzzy), 와일드카드 성능 주의사항**
 
 ---
@@ -99,6 +99,5 @@ GET /posts/_search
 
 ---
 
-## 다음 단계
-
-→ [11. Aggregation 집계](aggregations)
+## 이어서
+→ [Aggregation 집계](aggregations)

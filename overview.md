@@ -1,5 +1,5 @@
 # Elasticsearch 개요
-## 핵심 질문
+## 확인 포인트
 **Elasticsearch는 왜 필요한가? RDBMS와 무엇이 다른가?**
 
 ---
@@ -49,10 +49,9 @@ elasticsearch-vs-rdb (port 8081)   ← JPA LIKE 검색 (한계 체감)
 ```
 
 `GET /api/posts/search?keyword=Spring`을 두 앱에 동시에 보내 차이를 직접 확인한다.
-→ [20. Elasticsearch vs RDBMS 비교](elasticsearch-vs-rdb) 참고
+→ [Elasticsearch vs RDBMS 비교](elasticsearch-vs-rdb) 참고
 
 ---
 
-## 다음 단계
-
-→ [02. 핵심 개념: 인덱스/도큐먼트/샤드/레플리카](core-concepts)
+## 이어서
+→ [핵심 개념: 인덱스/도큐먼트/샤드/레플리카](core-concepts)

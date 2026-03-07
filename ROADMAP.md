@@ -94,6 +94,13 @@
 
 <br />
 
+## 재검토 루틴
+
+- [위키 재검토 루프](wiki-review-loop)
+- [위키 재검토 로그](wiki-review-log)
+
+<br />
+
 ## 빠른 진입 링크
 
 - [Home](Home)

@@ -1,6 +1,6 @@
 # 성능 튜닝
 
-## 핵심 질문
+## 확인 포인트
 **slow log 진단, bulk indexing 전략, refresh_interval 조정**
 
 ---
@@ -84,6 +84,5 @@ operations.bulkIndex(queries, Post.class);
 
 ---
 
-## 다음 단계
-
-→ [17. nested와 parent-child 관계](nested-and-parent-child)
+## 이어서
+→ [nested와 parent-child 관계](nested-and-parent-child)

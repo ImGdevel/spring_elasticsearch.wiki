@@ -1,6 +1,6 @@
 # 매핑과 필드 타입
 
-## 핵심 질문
+## 확인 포인트
 **text vs keyword 차이는? dynamic mapping의 함정은?**
 
 ---
@@ -86,6 +86,5 @@ PUT /posts
 
 ---
 
-## 다음 단계
-
-→ [06. 분석기/토크나이저/필터와 nori](analyzers-tokenizers)
+## 이어서
+→ [분석기/토크나이저/필터와 nori](analyzers-tokenizers)
