@@ -3,6 +3,7 @@
 - [Home](Home)
 - [문서 인덱스](README)
 - [문서 로드맵](ROADMAP)
+- [심화 로드맵](advanced-roadmap)
 
 ## 시작
 
@@ -25,18 +26,24 @@
 - [Aggregation 집계](aggregations)
 - [페이지네이션과 정렬](pagination-and-sorting)
 - [하이라이트와 Suggest 자동완성](highlight-and-suggest)
+- [query 내부 동작과 스코어링](query-internals-and-scoring)
 
 ## 운영/심화
 
 - [인덱스 생명주기 관리 (ILM)](index-lifecycle)
 - [복제와 샤딩](replication-and-sharding)
 - [성능 튜닝](performance-tuning)
-- [nested와 parent-child 관계](nested-and-parent-child)
 - [모니터링](monitoring)
 - [재색인과 Alias](reindex-and-alias)
-- [Elasticsearch vs RDBMS 비교](elasticsearch-vs-rdb)
+- [nested와 parent-child 관계](nested-and-parent-child)
+- [클러스터 운영과 장애 복구](cluster-operations-and-failure-recovery)
 
-## 기록
+## 장애 대응
 
+- [트러블슈팅 플레이북](troubleshooting-playbook)
 - [초기 세팅 트러블슈팅 기록](initial-setup-troubleshooting)
 - [Phase 4~5 실행 트러블슈팅 기록](phase4-5-execution-troubleshooting)
+
+## 비교
+
+- [Elasticsearch vs RDBMS 비교](elasticsearch-vs-rdb)
