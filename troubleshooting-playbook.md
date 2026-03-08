@@ -4,6 +4,21 @@ Elasticsearch를 다루면서 자주 맞닥뜨리는 문제를 "증상 -> 원인
 
 <br />
 
+## 바로 보는 명령
+
+```bash
+GET /_cluster/health
+GET /_cat/indices?v
+GET /_cat/shards?v
+GET /_cluster/allocation/explain
+GET /_nodes/stats/jvm,fs,indices
+GET /_nodes/hot_threads
+```
+
+문제가 커지기 전에 이 여섯 개 결과를 먼저 확보해 두면, 뒤에서 원인 추적이 훨씬 빨라진다.
+
+<br />
+
 ## 1) cluster status RED
 
 증상:
@@ -18,6 +33,7 @@ Elasticsearch를 다루면서 자주 맞닥뜨리는 문제를 "증상 -> 원인
 - 대량 색인 중단
 - `_cluster/allocation/explain` 원인 파악
 - 디스크 여유 확보
+- replica 복구 전까지 추가 배치 작업 보류
 
 근본 조치:
 - shard/replica 전략 재조정
@@ -40,6 +56,7 @@ Elasticsearch를 다루면서 자주 맞닥뜨리는 문제를 "증상 -> 원인
 - 문제 쿼리 제한
 - timeout 설정 점검
 - profile로 병목 단계 확인
+- slow log 상위 쿼리부터 분리
 
 근본 조치:
 - 쿼리 DSL 재설계
@@ -84,6 +101,7 @@ Elasticsearch를 다루면서 자주 맞닥뜨리는 문제를 "증상 -> 원인
 - 무거운 쿼리 차단
 - heap/GC 상태 점검
 - hot thread 확인
+- fielddata 사용 필드 우선 확인
 
 근본 조치:
 - doc_values 중심 설계

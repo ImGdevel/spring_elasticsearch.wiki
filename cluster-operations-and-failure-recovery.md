@@ -4,6 +4,22 @@
 
 <br />
 
+## 첫 10분 확인 명령
+
+```bash
+GET /_cluster/health
+GET /_cat/shards?v
+GET /_cat/nodes?v
+GET /_cluster/allocation/explain
+GET /_nodes/stats/jvm,fs,indices
+GET /_nodes/hot_threads
+```
+
+처음 10분에는 장애 원인을 확정하려고 오래 붙잡지 않는다.
+상태, 할당, 디스크, JVM, hot thread만 먼저 확인한다.
+
+<br />
+
 ## 장애 등급
 
 - P1: RED 상태, primary shard 미할당, 쓰기/읽기 영향
@@ -17,8 +33,8 @@
 1. `_cluster/health`와 `_cat/shards`로 primary 상태 확인
 2. `_cluster/allocation/explain`으로 미할당 원인 확인
 3. 디스크/노드 가용성 확인
-4. 임시 완화(traffic 제한, bulk 중단)
-5. 할당 복구 후 검색/색인 smoke test
+4. 대량 색인과 배치 작업을 먼저 중단
+5. 임시 완화 후 검색/색인 smoke test
 
 <br />
 

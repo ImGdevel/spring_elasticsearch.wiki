@@ -5,3 +5,4 @@
 | 날짜 | 범위 | 점검 결과 | 조치 |
 |---|---|---|---|
 | 2026-03-08 | 전체 위키 30개 페이지 | 템플릿 헤더/숫자 링크 라벨 잔존 확인 | `핵심 질문 -> 확인 포인트`, `다음 단계 -> 이어서`, `[01. ...]` 형식 링크 라벨 제거 |
+| 2026-03-08 | 자동 스캔 + 심화 문서 3개 수동 리뷰 | 구조 위반 없음, 리뷰 명령 예시가 자기 문서를 다시 잡는 false positive 확인 | `wiki-review-loop` 스캔 명령을 `--glob` 기준으로 수정, `cluster-operations-and-failure-recovery`와 `troubleshooting-playbook`에 즉시 확인 명령 보강, `advanced-roadmap`에 주차별 산출물 추가 |

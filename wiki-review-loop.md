@@ -39,9 +39,9 @@
 
 1. 자동 스캔 (5분)
 ```bash
-rg -n "한 장 요약|완벽 가이드|A to Z|무엇을 볼 때|문제 생겼을 때|작업할 때" *.md
-rg -n "\(\./|\(\.\./|Study/|Solved/" *.md
-rg -n "^## 핵심 질문|^## 다음 단계|\[[0-9]{2}\. " *.md
+rg -n "한 장 요약|완벽 가이드|A to Z|무엇을 볼 때|문제 생겼을 때|작업할 때" . --glob '*.md' --glob '!wiki-review-loop.md' --glob '!wiki-review-log.md'
+rg -n "\(\./|\(\.\./|Study/|Solved/" . --glob '*.md' --glob '!wiki-review-loop.md' --glob '!wiki-review-log.md'
+rg -n "^## 핵심 질문|^## 다음 단계|\[[0-9]{2}\. " . --glob '*.md' --glob '!wiki-review-loop.md' --glob '!wiki-review-log.md'
 ```
 
 2. 수동 샘플 리뷰 (10분)
